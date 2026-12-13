@@ -78,6 +78,6 @@ Aero is free and made in spare time. If it helped you, consider supporting its d
 
 ## License
 
-Copyright © 2026 Aero. All rights reserved.
+Copyright © 2026 Zeniel Otsuka. All rights reserved.
 
 Aero is free to download and use from the official Releases. Copying, redistributing, selling, reselling, publishing modified versions, or claiming authorship of Aero (in whole or in part) is prohibited without written permission. See the [LICENSE](LICENSE) file for details.
