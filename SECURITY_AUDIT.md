@@ -1,6 +1,6 @@
-# Security Audit — Aero Clips
+# Security Audit — Aero
 
-Date: 12/12/2026 · Scope: `Aero Clips\main.cpp`, `Aero Clips.rc`, `resource.h`, `Aero Clips.vcxproj`, `AeroClips.iss` and the final `Aero.exe` binary (via `dumpbin`).
+Date: 12/12/2026 · Scope: `Aero\main.cpp`, `Aero.rc`, `resource.h`, `Aero.vcxproj`, `Aero.iss` and the final `Aero.exe` binary (via `dumpbin`).
 
 ## Verdict
 

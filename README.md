@@ -36,7 +36,7 @@ See [`SECURITY_AUDIT.md`](SECURITY_AUDIT.md) for the full security audit behind 
 
 ## Download
 
-Download the latest `AeroSetup.exe` from this repository's **Releases** page and run it. Aero installs to `Program Files\Aero Clips` with Start Menu (and optional desktop) shortcuts and a standard uninstaller. Because the installer is not code-signed yet, Windows SmartScreen may show an "unknown publisher" warning — choose *More info → Run anyway*.
+Download the latest `AeroSetup.exe` from this repository's **Releases** page and run it. Aero installs to `Program Files\Aero` with Start Menu (and optional desktop) shortcuts and a standard uninstaller. Because the installer is not code-signed yet, Windows SmartScreen may show an "unknown publisher" warning — choose *More info → Run anyway*.
 
 ## Building from source
 
@@ -45,7 +45,7 @@ Requirements:
 - Visual Studio 2022/2026 with the **Desktop development with C++** workload
 - Inno Setup 6 (only for building the installer)
 
-The FFmpeg binary used as an embedded resource is **not** committed to this repository (it is larger than GitHub's per-file limit). You don't need to fetch it by hand: on the first build, `build.ps1` automatically downloads the official FFmpeg essentials build and places `ffmpeg.exe` in `Aero Clips\resources\`. (Manual alternative: download an official static FFmpeg build from ffmpeg.org and copy `ffmpeg.exe` to that same folder before building.)
+The FFmpeg binary used as an embedded resource is **not** committed to this repository (it is larger than GitHub's per-file limit). You don't need to fetch it by hand: on the first build, `build.ps1` automatically downloads the official FFmpeg essentials build and places `ffmpeg.exe` in `Aero\resources\`. (Manual alternative: download an official static FFmpeg build from ffmpeg.org and copy `ffmpeg.exe` to that same folder before building.)
 
 Either way, the finished app is fully self-contained: FFmpeg is embedded inside `Aero.exe`, extracted automatically on first run — end users need nothing external and no internet.
 
@@ -60,7 +60,7 @@ This produces a single `Aero.exe` in the repository root (the script removes any
 To build the installer:
 
 ```powershell
-& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" .\AeroClips.iss
+& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" .\Aero.iss
 ```
 
 This produces `Output\AeroSetup.exe`.
