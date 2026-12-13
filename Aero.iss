@@ -9,7 +9,7 @@
 [Setup]
 AppId={{6412ABF8-E9C5-416B-8911-790CB41A4BC3}
 AppName=Aero
-AppVersion=1.0.0
+AppVersion=1.0.1
 AppPublisher=Aero
 DefaultDirName={autopf}\Aero
 DefaultGroupName=Aero
