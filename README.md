@@ -27,7 +27,7 @@ Aero does **not** collect, track or send any data anywhere:
   - Settings (devices, resolution, camera position, hotkeys…) are saved only in `%LOCALAPPDATA%\Aero Clips\Aero Clips.ini` on your machine
   - The embedded FFmpeg is extracted to `%LOCALAPPDATA%\Aero Clips\ffmpeg.exe` on first run and used locally
 
-See [`AUDITORIA_SEGURANCA.md`](AUDITORIA_SEGURANCA.md) (in Portuguese) for the full security audit behind these statements.
+See [`SECURITY_AUDIT.md`](SECURITY_AUDIT.md) for the full security audit behind these statements.
 
 ## System requirements
 
