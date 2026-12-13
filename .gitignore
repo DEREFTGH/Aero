@@ -1,0 +1,21 @@
+# Build output
+x64/
+**/x64/
+Output/
+.vs/
+*.user
+
+# Binaries — never commit (GitHub rejects files over 100 MB; see README.md)
+*.exe
+*.pdb
+*.obj
+*.iobj
+*.ipdb
+*.res
+*.tlog/
+*.lastbuildstate
+*.recipe
+
+# Local settings (personal device names and paths — must stay on the user's PC)
+Aero Clips.ini
+*.ini
