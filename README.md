@@ -75,3 +75,9 @@ Aero is free and made in spare time. If it helped you, consider supporting its d
 
 - The app runs without administrator rights; settings and the extracted FFmpeg live in your private `%LOCALAPPDATA%\Aero Clips` folder (access restricted to your user account).
 - Recordings go to the folder you pick in the app (the Windows Videos folder by default). Network/UNC paths are intentionally rejected so recordings always stay on your PC.
+
+## License
+
+Copyright © 2026 Aero. All rights reserved.
+
+Aero is free to download and use from the official Releases. Copying, redistributing, selling, reselling, publishing modified versions, or claiming authorship of Aero (in whole or in part) is prohibited without written permission. See the [LICENSE](LICENSE) file for details.
